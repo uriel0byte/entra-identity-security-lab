@@ -1,0 +1,4 @@
+// Detection: Sign-in from a new country
+// ATT&CK (draft): T1078.004 Valid Accounts: Cloud Accounts
+// Data source: sign-in logs (confirm table name in Phase 3)
+// Status: not written

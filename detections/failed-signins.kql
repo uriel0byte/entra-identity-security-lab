@@ -1,0 +1,4 @@
+// Detection: Repeated failed sign-ins
+// ATT&CK (draft): T1110 Brute Force
+// Data source: sign-in logs (confirm table name in Phase 3)
+// Status: not written

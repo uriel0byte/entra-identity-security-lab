@@ -1,0 +1,4 @@
+// Detection: Privileged role assignment
+// ATT&CK (draft): T1098.003 Account Manipulation: Additional Cloud Roles
+// Data source: Entra audit logs (confirm in Phase 3)
+// Status: not written
