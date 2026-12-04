@@ -1,6 +1,6 @@
 # Entra ID + Sentinel Identity Security Lab
 
-**Status:** Planned. Phase 1 starts December 2026.
+**Status:** Planned. Phase 1 starts January 2026.
 
 **Edited with AI assistance.**
 
